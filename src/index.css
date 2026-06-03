@@ -1,0 +1,40 @@
+:root {
+  --purple: #6c63ff;
+  --purple-hover: #5a52e0;
+  --purple-light: #c8c4e8;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #222222;
+  --text-muted: #888888;
+  --border: #c8c4e8;
+  --shadow: 0 4px 24px rgba(108, 99, 255, 0.15);
+}
+
+html.dark {
+  --bg: #000000;
+  --surface: #1a1a1a;
+  --text: #eeeeee;
+  --text-muted: #aaaaaa;
+  --border: #333333;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+}
